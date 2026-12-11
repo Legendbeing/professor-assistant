@@ -1,0 +1,40 @@
+What is the personal computer operating system that organizes and uses a graphic desktop  environment?
+Windows
+Daisy wheel, Drum, chain etc are the__?
+Printers
+ASCII stands for__?
+American Standard Code for Information Interchange
+IBM stands for__?
+International Business Machines
+The first web browser is__?
+Mosaic
+What translates and executes program at run time line by line?
+Interpreter
+What kind of scheme is the HTTP protocol?
+Request/Response
+A DVD is an example of an__?
+Optical Disc
+Unwanted repetitious messages, such as unsolicited bulk e-mail is known as__?
+Spam
+Collecting personal information and effectively posing as another individual is known as the crime of__?
+Identity theft
+What converts an entire program into machine language ?
+Compiler
+The technology that stores only essential instructions on a microprocessor chip and thus enhances its speed is referred as__?
+RISC
+Unit of measurement of the output quality of a printer?
+Dot per sq. inch
+What are Light pen and joystick ?
+Input Devices
+In which year, the Microsoft company was founded?
+1975
+Large transaction processing systems in automated organisations use__?
+Batch Processing
+A computer cannot 'boot' if it does not have the__?
+Operating system
+A ________ is approximately a million bytes?
+Megabyte
+Which of the following commands is given to reboot the computer?
+Ctrl+Alt+Del
+What is the extension type of the excel 2007 files?
+.xlsx
