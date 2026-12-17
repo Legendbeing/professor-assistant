@@ -79,3 +79,25 @@ Congratulations Professor Sachin. Your exam is created and saved in my_exam.txt.
 | `ask_yes_no`, `ask_question_bank`, `ask_number_of_questions` | Keep asking until the input is valid |
 | `create_exam` | Runs one full exam from start to finish |
 | `main` | Welcome message and the loop for creating more exams |
+
+## IPO charts
+
+The IPO (Input, Processing, Output) charts below describe each module of the program.
+
+### IPO charts: main flow
+
+| Module | Input | Processing | Output |
+|---|---|---|---|
+| `main()` | name, Yes/No answer | Welcome and greet; repeat `create_exam()` while Yes | Messages on screen |
+| `ask_yes_no()` | prompt, typed reply | Lowercase the reply; ask again until yes or no | True or False |
+| `create_exam()` | professor name | Get bank and count, select, check output path, save | Exam file, confirmation |
+| `ask_question_bank()` | bank path | Read the file; ask again if unreadable or empty | path, pairs |
+
+### IPO charts: helper functions
+
+| Module | Input | Processing | Output |
+|---|---|---|---|
+| `read_question_bank()` | path | Open file, skip blank lines, pair lines | list of pairs |
+| `ask_number_of_questions()` | maximum, typed reply | Convert to int; check 1 to maximum | count |
+| `select_questions()` | pairs, count | Copy list; pick with randint and pop, count times | selected pairs |
+| `save_exam()` | path, selected | Write each question and answer on its own line | exam file |
