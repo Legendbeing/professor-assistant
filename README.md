@@ -3,7 +3,7 @@
 A small Python program that helps a professor create exams from a question bank.
 It picks random question-answer pairs and saves them to a new exam file.
 
-**Author:** Ghimire Sachin
+**Author:** Kafle Pratik
 
 ## Features
 
@@ -59,7 +59,7 @@ Then follow the prompts:
 
 ```
 Welcome to professor assistant version 1.0.
-Please Enter Your Name: Sachin
+Please Enter Your Name: pratik
 Hello Professor. Sachin, I am here to help you create exams from a question bank.
 Do you want me to help you create an exam (Yes to proceed | No to quit the program)? Yes
 Please Enter the Path to the Question Bank. data/question_bank.txt
